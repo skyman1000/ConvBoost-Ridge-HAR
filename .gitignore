@@ -1,0 +1,25 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large raw datasets (download separately; see Dataset/README.md)
+Dataset/**/*.mat
+Dataset/**/*.npy
+Dataset/**/*.npz
+
+# Training outputs, checkpoints, and regenerated local reports
+frame_wise/root_result_*/
+frame_wise/cdrop_experiments/
+frame_wise/pamap2_experiments/
+frame_wise/report/
+*.log
+*.tmp
+.training.lock
