@@ -1,17 +1,13 @@
-# Dataset Preparation
+# Dataset
 
-Download the preprocessed `.mat` datasets provided by the official [ConvBoost repository](https://github.com/sshao2013/ConvBoost):
+下载原仓库 [sshao2013/ConvBoost](https://github.com/sshao2013/ConvBoost) 提供的预处理 `.mat` 文件：
 
-- **Google Drive**: https://drive.google.com/drive/folders/1X0PHkBXWP3Td08kxwAxNBOlFjeBZkjlv?usp=sharing
+- 下载链接：https://drive.google.com/drive/folders/1X0PHkBXWP3Td08kxwAxNBOlFjeBZkjlv?usp=sharing
 
-Place the downloaded files into the following paths:
+放置路径：
 
 ```text
 Dataset/
-├── OPP/
-│   └── Opp79.mat       # 79 channels, 18 classes, 30 Hz
-└── PAMAP2/
-    └── PAMAP2.mat      # 52 channels, 12 classes, 33.3 Hz
+├── OPP/Opp79.mat
+└── PAMAP2/PAMAP2.mat
 ```
-
-`frame_wise/data/data_loader.py` automatically detects `Dataset/` in the repository root (as well as `../../Dataset/` for compatibility with the upstream layout).
